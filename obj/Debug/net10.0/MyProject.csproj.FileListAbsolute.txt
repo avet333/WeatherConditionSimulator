@@ -1,0 +1,14 @@
+/home/avet/CS/MyProject/bin/Debug/net10.0/MyProject
+/home/avet/CS/MyProject/bin/Debug/net10.0/MyProject.deps.json
+/home/avet/CS/MyProject/bin/Debug/net10.0/MyProject.runtimeconfig.json
+/home/avet/CS/MyProject/bin/Debug/net10.0/MyProject.dll
+/home/avet/CS/MyProject/bin/Debug/net10.0/MyProject.pdb
+/home/avet/CS/MyProject/obj/Debug/net10.0/MyProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/avet/CS/MyProject/obj/Debug/net10.0/MyProject.AssemblyInfoInputs.cache
+/home/avet/CS/MyProject/obj/Debug/net10.0/MyProject.AssemblyInfo.cs
+/home/avet/CS/MyProject/obj/Debug/net10.0/MyProject.csproj.CoreCompileInputs.cache
+/home/avet/CS/MyProject/obj/Debug/net10.0/MyProject.dll
+/home/avet/CS/MyProject/obj/Debug/net10.0/refint/MyProject.dll
+/home/avet/CS/MyProject/obj/Debug/net10.0/MyProject.pdb
+/home/avet/CS/MyProject/obj/Debug/net10.0/MyProject.genruntimeconfig.cache
+/home/avet/CS/MyProject/obj/Debug/net10.0/ref/MyProject.dll
